@@ -66,7 +66,6 @@ Filter by rating
 Sort products
 Navigate using pagination
 View product details
-
 📦 Product Details
 
 Each product has a dedicated details page displaying:
@@ -125,9 +124,7 @@ Authentication state
 Persisted login session
 Logout
 Protected checkout route
-
-Demo credentials:
-
+Demo Credentials
 Username: emilys
 Password: emilyspass
 💳 Checkout
@@ -268,7 +265,7 @@ productService.list()
      ↓
 apiClient.get()
      ↓
-DummyJSON
+DummyJSON API
 🧠 State Management
 
 ShopEase separates server state and client state.
@@ -285,5 +282,7 @@ Zustand
 Used for application/client state:
 
 Cart
+Wishlist
+Authentication
 Wishlist
 Authentication
